@@ -15,7 +15,7 @@
     "namespace": "communication"
   },
   "dependencies": {
-    "@museumwnf/communication-data": "^1.0.32",
+    "@museumwnf/communication-data": "^1.0.33",
     "@museumwnf/viewer-core": "^2.32.0",
     "@museumwnf/viewer-i18n": "^7.0.0",
     "@museumwnf/viewer-layout": "^3.94.0",
